@@ -1,6 +1,13 @@
 # HR Analytics — Employee Attrition Analysis
 
+[![GitHub repo](https://img.shields.io/badge/GitHub-Strike--22/HR_Analytics-blue?logo=github)](https://github.com/Strike-22/HR_Analytics)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Jupyter Notebook](https://img.shields.io/badge/Made%20with-Jupyter-orange?logo=jupyter)](https://jupyter.org/)
+[![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)](https://www.python.org/)
+
 An end-to-end exploratory data analysis (EDA) project on employee attrition using Jupyter notebooks. The goal is to understand what drives employees to leave the company and uncover patterns in the HR workforce data.
+
+**🔗 Live repository:** https://github.com/Strike-22/HR_Analytics
 
 ## 📊 Project Overview
 
@@ -47,7 +54,7 @@ HR_Analytics/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/HR_Analytics.git
+git clone https://github.com/Strike-22/HR_Analytics.git
 cd HR_Analytics
 ```
 
